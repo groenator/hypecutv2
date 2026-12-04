@@ -174,6 +174,7 @@ def build_parser() -> argparse.ArgumentParser:
         "contact-sheet", help="one labelled grid of frames — what an agent looks at"
     )
     sheet.add_argument("source", help="input video file")
+    sheet.add_argument("-q", "--quiet", action="store_true")
     sheet.add_argument("-o", "--output", default="contact-sheet.png")
     sheet.add_argument("--plan", help="cut list; without one, sample the whole video evenly")
     sheet.add_argument("--count", type=int, default=12, help="tiles when sampling evenly")
